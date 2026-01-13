@@ -1,0 +1,71 @@
+.border-red{
+    border: 50px solid red ;
+}
+
+.border-green{
+    border: 50px solid  green;
+}
+
+.border-blue{
+    border: 50px solid blue;
+}
+
+
+.img-size {
+    width: 200px;
+}
+
+.margin-space {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+.padding-space {
+    padding: 50px;
+}
+
+/* 전체 컨테이너 */
+.challenge2{
+  padding: 0 10%;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      #ffffff 0px,
+      #ffffff 24px,
+      #e9e9e9 25px
+    );
+}
+
+/* 모든 h1 */
+.challenge2 h1{
+  color: #9b59b6;
+}
+
+/* 모든 h1 앞에 Topic: */
+.challenge2 h1::before{
+  content: "Topic: ";
+}
+
+/* 첫 번째 h1만 가운데 정렬 */
+.challenge2 h1:first-of-type{
+  text-align: center;
+}
+
+/* 모든 p 공통 스타일 */
+.challenge2 p{
+  font-size: 16px;
+  font-family: Verdana, sans-serif;
+  font-style: italic;
+}
+
+/* sub-header 색 */
+.challenge2 .sub-header{
+  color: #2980b9;
+}
+
+/* p의 첫 글자 스타일 */
+.challenge2 p::first-letter{
+  font-size: 200%;
+  color: #2980b9;
+}
